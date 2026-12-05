@@ -25,7 +25,7 @@ I hold two individually verified Google course credentials: Manage Security Risk
 I welcome research conversations, early-career cybersecurity and security-engineering opportunities, technical collaboration and knowledge exchange.
 
 GitHub: https://github.com/shekidele
-Portfolio: https://shekidele.github.io/cyberproject.github.io/portfolio/
+Portfolio: https://shekidele.github.io/portfolio/
 LinkedIn: https://www.linkedin.com/in/petershekidele/
 
 ## Experience
@@ -90,7 +90,7 @@ Only add a skill to LinkedIn if you can explain and demonstrate it in an intervi
 2. CipherGuard — https://github.com/shekidele/ML-SymmetricEncryption
 3. Phishing Detection academic project material — link the actual report/presentation only if you choose to make it public.
 4. AdoptAJob — https://github.com/bhsei/26A
-5. Portfolio — https://shekidele.github.io/cyberproject.github.io/portfolio/
+5. Portfolio — https://shekidele.github.io/portfolio/
 
 ## Accuracy rules
 
