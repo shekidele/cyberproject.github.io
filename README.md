@@ -44,7 +44,7 @@ This is a demo/student finance application. It stores data in the user's browser
 ## Professional portfolio
 The owner's cybersecurity and software-engineering portfolio is published separately at:
 
-- https://shekidele.github.io/portfolio/
-- Printable CV: https://shekidele.github.io/portfolio/cv.html
+- https://shekidele.github.io/cyberproject.github.io/portfolio/
+- Printable CV: https://shekidele.github.io/cyberproject.github.io/portfolio/cv.html
 
 The original FinanceTracker application remains the root project and is not replaced by the portfolio.
