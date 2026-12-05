@@ -39,3 +39,12 @@ This is a demo/student finance application. It stores data in the user's browser
 - Add dark mode
 - Add accessibility testing
 - Add formal requirements and UML diagrams
+
+
+## Professional portfolio
+The owner's cybersecurity and software-engineering portfolio is published separately at:
+
+- https://shekidele.github.io/portfolio/
+- Printable CV: https://shekidele.github.io/portfolio/cv.html
+
+The original FinanceTracker application remains the root project and is not replaced by the portfolio.
