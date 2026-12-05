@@ -3,8 +3,8 @@
 Personal portfolio website and professional profile materials for Peter Richard Shekidele.
 
 ## Live pages
-- Portfolio: https://shekidele.github.io/cyberproject.github.io/portfolio/
-- Printable CV: https://shekidele.github.io/cyberproject.github.io/portfolio/cv.html
+- Portfolio: https://shekidele.github.io/portfolio/
+- Printable CV: https://shekidele.github.io/portfolio/cv.html
 - LinkedIn profile copy: [LINKEDIN_PROFILE.md](LINKEDIN_PROFILE.md)
 - Evidence register: [PROFILE_FACTS.md](PROFILE_FACTS.md)
 
