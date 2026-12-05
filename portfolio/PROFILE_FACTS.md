@@ -64,5 +64,5 @@ Do not add advanced penetration-testing, SIEM, cloud or deep-learning tools to p
 - Only use Peter Richard Shekidele as the person's name in portfolio copy. Institution and employer names are included as organizations, not people.
 
 ## Canonical website paths
-- Portfolio page (expected GitHub Pages path for the user-site repository): https://shekidele.github.io/portfolio/
-- Printable CV: https://shekidele.github.io/portfolio/cv.html
+- Portfolio page (expected GitHub Pages path for the user-site repository): https://shekidele.github.io/cyberproject.github.io/portfolio/
+- Printable CV: https://shekidele.github.io/cyberproject.github.io/portfolio/cv.html
