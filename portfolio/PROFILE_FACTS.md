@@ -62,3 +62,7 @@ Do not add advanced penetration-testing, SIEM, cloud or deep-learning tools to p
 ## Personal data and privacy
 - Do not publish private email, phone number, student number, passport details, CSC records, transcript scans or private repositories.
 - Only use Peter Richard Shekidele as the person's name in portfolio copy. Institution and employer names are included as organizations, not people.
+
+## Canonical website paths
+- Portfolio page (expected GitHub Pages path for the user-site repository): https://shekidele.github.io/portfolio/
+- Printable CV: https://shekidele.github.io/portfolio/cv.html
